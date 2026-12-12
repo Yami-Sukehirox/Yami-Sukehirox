@@ -1,3 +1,4 @@
+
 Hi there! 
 I'm Lian, a BSIT Student and Aspiring Software Engineer based in Cebu, Philippines.
 
@@ -8,4 +9,6 @@ I work with Python, JavaScript, C#, C++, FastAPI, Django, Node.js, MySQL, Postgr
 Beyond software development, I'm interested in IT infrastructure, cloud technologies, and robotics. I continuously explore new tools, strengthen my engineering foundations, and build practical projects that turn ideas into working solutions.
 
 My long-term goal is to become an AI Software Engineer, combining software engineering, machine learning, and intelligent systems to create impactful technology.
+
+
 <img src="https://raw.githubusercontent.com/sebasrp/sebasrp/master/cyberpunk.pixelart.Akito_One.gif" alt="cyberpunk pixel art gif from Akito_One">
