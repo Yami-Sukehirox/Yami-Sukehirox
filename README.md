@@ -11,4 +11,5 @@ Beyond software development, I'm interested in IT infrastructure, cloud technolo
 My long-term goal is to become an AI Software Engineer, combining software engineering, machine learning, and intelligent systems to create impactful technology.
 
 
+
 <img src="https://raw.githubusercontent.com/sebasrp/sebasrp/master/cyberpunk.pixelart.Akito_One.gif" alt="cyberpunk pixel art gif from Akito_One">
